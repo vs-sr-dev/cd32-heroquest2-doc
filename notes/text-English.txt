@@ -1,0 +1,363 @@
+== _work/unpacked/English.Bin: 35479 bytes, 362 entries, table 1448 bytes
+   0  0005a8  00000000
+   1  0005a8  00000000
+   2  0005b0  
+   3  0005b2  
+   4  0005b2  
+   5  0005be  \r\rYou have just sprung a trap.
+   6  0005dd  \r\rYou have just stood on an already\rsprung trap.
+   7  00060e  \r\rYour attempt to cast a spell has\rfailed.
+   8  000639  \rAll your characters have now died, \ryour quest has failed.\r
+   9  000676  \r     A thorough search of the\r     surrounding area\r     reveals nothing of importance.
+  10  0006cf       After a search around the\r     area you find something but\r     have no where to put it because\r     your backpack is full.\r     You carefully put the object back\r     hoping that nobody else will find it.
+  11  0007a2  Broad Sword.
+  12  0007af  Short Sword.
+  13  0007bc  Great Sword.
+  14  0007c9  Dagger.
+  15  0007d1  Shield.
+  16  0007d9  Pole Arm.
+  17  0007e3  Paravane Shield.
+  18  0007f4  Staff.
+  19  0007fb  The Oracle Stone.
+  20  00080d  Talisman of Lore.
+  21  00081f  Amulet of Tambor Rin.
+  22  000835  Potion of Health.
+  23  000847  Potion of Strength.
+  24  00085b  Potion of Perception.
+  25  000871  Helm of Casting.
+  26  000882  Boots of Speed.
+  27  000892  Ring of Elements.
+  28  0008a4  Sleep spell.
+  29  0008b1  Ring of Wonders.
+  30  0008c2  Spell of Lightning Bolt.
+  31  0008db  Key of Bone.
+  32  0008e8  Gloves of Strength.
+  33  0008fc  Ball of Flame.
+  34  00090b  Scroll of Fire Ball.
+  35  000920  Ring of Sure Sight.
+  36  000934  Potion of Swift Wind.
+  37  00094a  Potion of Rock Skin.
+  38  00095f  Potion of Courage.
+  39  000972  Ring of Movement.
+  40  000984  Axe.
+  41  000989  Dagger of Might.
+  42  00099a  Amulet of Protection.
+  43  0009b0  Gauntlets of Virtue.
+  44  0009c5  Albios Helm.
+  45  0009d2  Palaestra Sceptre.
+  46  0009e5  Chain Mail Armour.
+  47  0009f8  Plate Mail Armour.
+  48  000a0b  Staff of Doom.
+  49  000a1a  Bane Short Sword.
+  50  000a2c  Helm of Defence.
+  51  000a3d  Cloak of Warding.
+  52  000a4f  Healing Wind Spell.
+  53  000a63  Wall of Water Spell.
+  54  000a78  Wall of Fire Spell.
+  55  000a8c  Spell of Demoralise.
+  56  000aa1  Ring of Fire Balls.
+  57  000ab5  Crystal of Swift Wind.
+  58  000acc  Ring of Swift Wind.
+  59  000ae0  Heroic Brew.
+  60  000aed  Tool Kit.
+  61  000af7  Potion of Mind Control.
+  62  000b0f  Ring of Detection.
+  63  000b22  Crystal of Water Wall.
+  64  000b39  Ring of Courage.
+  65  000b4a  Ring of Rockskin.
+  66  000b5c  Heal body Spell.
+  67  000b6d  Flame of Healing Spell.
+  68  000b85  Water of Healing Spell.
+  69  000b9d  Scroll of Create Pit.
+  70  000bb3  Armour of Darkness.
+  71  000bc7  Biter Dagger.
+  72  000bd5  Spell of Stone Bridge.
+  73  000bec  Spell of Fear.
+  74  000bfb  Spell of Tempest.
+  75  000c0d  Spell of Rust.
+  76  000c1c  Pass Rock Spell.
+  77  000c2d  Scroll of Thorastin.
+  78  000c42  Staff of Teleportation.
+  79  000c5a  Venom Broadsword.
+  80  000c6c  Old Parchment.
+  81  000c7b  Back Pack
+  82  000c85  Spells
+  83  000c8c  Equipped
+  84  000c95  Potions
+  85  000c9e  00
+  86  000c9e  00
+  87  000ca2  0000
+  88  000ca2  0000
+  89  000ca8  ..
+  90  000ca8  ..
+  91  000cac  76543210
+  92  000cac  76543210
+  93  000cb5  Loading...
+  94  000cc0  Please insert Legacy of Sorasil Patch
+  95  000ce6  Please insert Legacy of Sorasil Disk 1
+  96  000d0d  Please insert Legacy of Sorasil Disk 2
+  97  000d34  Please insert Legacy of Sorasil Disk 3
+  98  000d5b  The Barrow Mound of Yaserat
+  99  000d77  <To reach the Island of Rin and Ironwood Forest\ryou must cross the Shadow Mountains my young\rfriends - not a very hospitable place to be sure.\rIt would take far too long to travel around them\ras the range stretches for many hundreds of miles,\rso to this end, you must tread the path that takes\ryou through the Valley of Sorrow, a region of very\rnarrow gullies. Within the Valley of Sorrow lies\rthe Tomb of Yaserat, an infamous Vampire-King of\rlegend. You must pass through his cold halls to\rreach the far side of the mountains.>
+ 100  000f88  <Legend and ancient texts tells of Yaserats> Door\rof Skulls, a magical door, which to open needs the\rVampires> Key of Bone. Guarding this door is a\rstone Golem called the Warrior of Stone, which is\rsaid to be invincible unless the Ring of Elements\ris worn to combat it.>\r\r<Both the Key of Bone and the Ring of Elements\rare rumoured to lie within Yaserats> Barrow.\rPassage cannot be made without these relics.>\r\r<Look hard and beware the Vampire Yaserat and\rhis legions...>
+ 101  001161  The Oracle Stone
+ 102  001161  The Oracle Stone
+ 103  001161  The Oracle Stone
+ 104  001172  <Ten score years ago the Oracle Stone became\rthe hub of controversy between Aranwyth the\rHigh-Elf King and the Elven nation of Ironwood\rForest whom he ruled. Aranwyth>s predecessors\rhas been cruel and ignorant and many bloody\rwars had ravaged the beauty of the forest as\ra result. Under Aranwyth the Elves were contented,\rand trade and relations with others was excellent.>\r\r<But on that fateful day, an ominous shadow\rappeared at the back of the king>s mind.\rBecoming obsessed with the horror that things\rcould change back to how they had once been,
+ 105  001399  Aranwyth began construction of a Talisman of\rPrediction from the long-dead bones of his\rpredecessors with the aid of his best Elven\rMagicians.\r\rMost Elves were shocked when they heard\rof Aranwyths desecration, but when they finally\rsaw the Oracle Stone he held before them, they\rbecame spell-bound by it>s beauty and power.>\r\r<With the King>s new toy, the Elven kingdom\rbegan to witness peace and prosperity like\rnever before. Famines were avoided, disease\ralmost wiped out, and wars became distant\rmemories. But then came the fateful night when
+ 106  0015bb  Aranwyth>s body was found beneath the castle>s\rhighest tower with a dagger stuck in his chest.\rIt was learned much later by one of the Elven\rmagicians that Aranwyth>s Oracle Stone could \rnot foretell the future of the one who asked\rit>s secrets. Thus was Aranwyth>s downfall.>\r\r<Before the Magician>s Council could react to\rthe kings death, bloody war began to rage\rbetween Elven kind as one clan accused the\rother of assassination. Great magic>s were cast\rand spells woven as one by one the Elven>s minds
+ 107  0017b5  twisted in bitterness and resentment. Such was\rtheir anger that the Underworld spoke to them\rand drew the Elves to an icy death never to be\rseen again.>\r\r<Word has spread to me, brave adventures, that\rthe once-lost Oracle Stone is nearing discovery\rin Iron-wood forest. Dark Elves have been seen\rthere amongst the ruins. You must be swift and\rretrieve the Oracle Stone before they do, for\rthe Dark Elves are surely in league with Lord\rVenthrax.>\r\r<Be swift, but be careful.>
+ 108  001990  The Island of Rin
+ 109  0019a2  <Once a thriving Temple and Cultural Centre,\rthe land of Garathor is now a dark place of\rhaunted lagoon and shivering marsh where the\rcries of the undead can be heard above unholy\rwind blowing from distant fen. This derelict\rplace was once the home of Tambor-Rin, a\rmystic from far and wide - killed by the corrupt\rhand of the Dark Elves, but legend has it that\rRins Amulet of Healing still rests within the\rcrumbling walls of his forgotten Temple of\rTruth, now home to a colony of Mire-men and\rDrago-liche.>
+ 110  001c59  Temple, but tread carefully for without it>s\rsecrets death shall come swift and surely.>\r\r<Rumour talks of the lizard-lord, Thorastin,\rwhose war-cry echoes the mires and stagnant\rpools. He is said to possess a scroll which\rshows the one safe route through and across\rthe Maze of Madness. Find Thorastin and you>ll\rfind the scroll to help you.>\r\r<Brave journey men locate the Amulet of\rTambor-Rin for our time ebbs like the outward\rtide.>
+ 111  001e0f  The Castle of Dark Corruption
+ 112  001e0f  The Castle of Dark Corruption
+ 113  001e0f  The Castle of Dark Corruption
+ 114  001e2d  <High upon a densely wooded hill, one days travel\rto the north of here sits a dark and forbidding\rshadow of stone known to travellers and minstrels\ralike as the Castle of Dark Corruption a name not\rso far from the truth.>\r\r<Once the splendid manor of a long-forgotten Lord,\rthe castle is the Headquarters of a clan of\rRatmen and their vile Priest Hornson Vilebreath.\rWhat their immediate plans are no-one can tell,\rbut travellers to my store tell of strange lights\rseen above the castle on chill nights. Some also\rtell of dark winged creatures which fly on\runnatural winds amongst the ruined towers and\rparapets at twilight.>
+ 115  00209f  <It is rumoured that the Ratmen posses an item\rsacred to them, a Staff of Teleportation which\rthey cunningly use to surprise enemy clans,\rambush travellers and to wreak havoc on distant\rvillages.>\r\r<Go then if you dare to the Castle of Dark\rCorruption, but let me warn you, their Staff of\rTeleportation will be guarded heavily: the Ratmen\rwould rather die than relinquish its power to any\renemy.>
+ 116  00222c  The Sewers of Koth
+ 117  00222c  The Sewers of Koth
+ 118  00222c  The Sewers of Koth
+ 119  00223f  <Once the proudest city in Rhia, the ruins of Koth\rare now riddled with dark places where shadowy\rcreatures skulk in the darkness, awaiting the\rfoolhardy traveller. Koth was once the major\rriver-port for Rhia when great barges and\rshooners of many-coloured sails sailed the trade\rroute, full to brimming with spices and trade\rgoods from foreign lands.>\r\r<Since the war with the Dwarves of Khaz-Aldoth who\rhad taken a dislike to General Nor-Galin - Koth>s\rmilitary leader, after he had double-crossed them\rover a shipment of arms - the ruins of Koth and\rin particular it>s sewers, have become overrun with\rthe White-Tooth Clan of Ratmen whose leader is\rPriest Gruntas Foul.
+ 120  0024e0  Recently, they have been\robsessed with raiding and plundering the small\rhamlets and villages around the shores of Lake\rKanth.>\r\r<Beneath the ruins of Koth lies the temple of the\rWhite-Tooth Clan, well hidden within the miles of\rsewers and cess-pits. Somewhere - in some dark\rcorner - within this foul place rests Paravane,\rthe shield of Sorasil.>\r\r<Be of open eye, look closely, for it is surely\rwell hidden from raiders...>
+ 121  002689  Khaz-Aldoth
+ 122  002689  Khaz-Aldoth
+ 123  002689  Khaz-Aldoth
+ 124  002695  <Long ago - at the time of Sorasil>s crusades -\rthe place known by travellers as The Hellpits,\rand Khaz-Aldoth by the more learned, had become\rthe centre for all Dwarven metal workers in the\rknown world.  For many years the forges belched\rout their fires as the Khaz-Aldoth Dwarves strove\rfor perfection in all they constructed. So prized\rwere the artifacts they made, that they could\rname almost any price for them.>\r\r<Year after long year the Dwarves toiled until one\rday a new seam of metal was mined and forged. The\rDwarves named the metal Diamond Iron, for it was
+ 125  0028ce  indeed as hard as Diamond when smelted and forged\rfor weapons. But there was a price to pay, for\rthe metal was seeped in the foul odour of chaos\rand at first the Dwarves were ignorant of it\runtil - of course - it was too late. As they\rremain today, the Dwarves of Khaz-Aldoth became\rbitter and twisted shadows of what they had once\rbeen, tainted by the evil seeping from their\rforges far below the mountains.>
+ 126  002a68  <Deep within these haunted halls lie the Shielding\rCloaks of Sorasils> Knights. The Oracle Stone\rtells that they are warded by very powerful\rDwarven and chaotic magic>s, but is unclear as\rto what. Also guarding the cold halls of\rKhaz-Aldoth are the Rockeaters, a malign race\rof creature used as hounds by the Dwarves to\rliterally eat new passageways and mine the\rseams of Diamond Iron deep within the earth.>
+ 127  002c01  The Temple of Oblivion
+ 128  002c01  The Temple of Oblivion
+ 129  002c18  <The Temple of Oblivion is probably the last\rremaining sect where Drago-Liche Cenobites still\rworship the ancient Kolchoth Dragon, Kavule. Long\rago - when the sect was young - at each corner of\rthe known world, such Temples and great pyramids\rcommanded authority over many lands.\rThe priests of such Temples - known as Wings of\rKavule - where powerful Drago-Liche had knowledge\rof Arcane Magic.  But most probably, their most\rpowerful magic lay in the art of Teleportation\rwhich when used cunningly could transport entire\rlegions of Drago-liche from one land to another.
+ 130  002e53  Moreover - as history has it - on the full moon\rof every month and after long ceremonies, the\rpyramids known as the Eyes of Kavule would\rteleport to another land, or perhaps another\rplane to make it almost impossible for their\renemies to track them down.>
+ 131  003137  The Oracle Stone has revealed that the\rtemple pass-key for this month contains six\rletters. By further investigation it has been\rlearnt that the word is one of four\rpossibilities:>\r\rXANTHU, the priest of the sect.\r\rKAVULE, the Dragon which the temple worship.\r\rALBIOS, the name of power of the Helm you seek.\r\rKULCAT, the founder Priest of the sect.
+ 132  003295  The Temple of Sorasil
+ 133  003295  The Temple of Sorasil
+ 134  0032ab  <At the summit of Mount Spire, at the top of the\rknown world and at the head of the 10,000 steps\rof Sorasil>s Stair, lies the crumbling ancient\rhome of the Order of the Knights Vigilant. Once\rthis place was the hub of all politics for\rfree-men as the virtuous knights sat and planned\rraids against Astor De Velle>s soldiery.>\r\r<Deep within the temple lies Sorasils> Prayer\rRoom where rests legendary Palaestra upon\rthe main altar. This whole room is trapped by a\rmaze of sorts but here the Oracle Stone is
+ 135  0034a5  uncertain and unrevealing of exactly how it works.\rOne thing is sure - if the maze is trodden\rincorrectly, the temple defences will be alerted\rof intruders.>\r\r<Making their home within the outer compound of\rthe temple are a race of warrior type creatures\rknown as the Kcintu who have burrowed into Mount\rSpire and created a complex series of tunnels\rwhich connect their warren nests.>
+ 136  003626  Venthrax Castle
+ 137  003626  Venthrax Castle
+ 138  003626  Venthrax Castle
+ 139  003636  <Very soon, you approach the unwelcome sight of a\rforest and judging by its size and composition,\ryou believe it may be similar to the one encounted\rclose to the Temple of Oblivion. With shrugs of\rresignation you enter...\r\r<Something tells you that the enchanted forest\rare of Venthraxs> doing, perhaps created to ward\ragainst his enemies. Leaving what you hope is the\rlast of them behind you continue eastwards until\ryou spy a small copse. A cry for help from within\ralerts you...
+ 140  003818  You now climb impossible paths slowly upwards\rtowards the towering monolith of Venthrax Castle,\rwhose topmost towers bathe in some unnatural light.\rFlashes of light dance above you as you climb even\rfurther. Thousands of bats dance and whirl to some\runheard song among the battlements their shrill\rcries a warning to turn back.\r\rSomewhere deep inside the castle lies the Garden\rof Disorder beyond the portal which will take you\ronto the Chaos Planes to confront Lord Venthrax.
+ 141  0039f5  The initial task has comparisons to the entrance\rpuzzle found at the Temple of Oblivion except\rdepending on where each character arrives at the\rcastle, the code is different.\r\rThe Oracle Stone suggests the code words\rare BANE, HELM, KOTH and LORD
+ 142  003aec  Accept this quest.
+ 143  003aec  Accept this quest.
+ 144  003aff  Yes
+ 145  003b03  No
+ 146  003b06  \rFollowing a thorough search of the\rsurrounding area you find a trap.
+ 147  003b4c  \rAfter a detailed search of the immediate\rarea you find a trap. You also find a door\rconcealed in the wall.
+ 148  003bb8  \rA detailed search of the immediate area\rreveals some traps. You also find some\rdoors concealed in the wall.
+ 149  003c25  \rA thorough search of the surrounding area\rreveals a secret door in the wall.
+ 150  003c73  \rA thorough search of the surrounding area\rreveals some secret doors in the wall.
+ 151  003cc5  \rFollowing a thorough search of the\rsurrounding area you find several traps.
+ 152  003d12  \rA thorough search of the surrounding area\rreveals some traps, and a secret door in\rthe wall.
+ 153  003d70  \rA thorough search of the surrounding area\rreveals some traps, and several secret\rdoors in the wall.
+ 154  003dd5  After searching the surrounding area,\rin a battered old Casket you find a\rPotion of Health.
+ 155  003e31  In a ceramic urn you find 40 Gold\rCoins.
+ 156  003e5a  After closely inspecting the wall you\rfind a secret compartment that\rcontains 25 Gold Coins.
+ 157  003eb7  In a dusty old chest you find a\rHelm of Casting.
+ 158  003ee8  In a secret compartment are some\rBoots of Speed.
+ 159  003f19  Hidden in a small casket are 100\rGold Coins.
+ 160  003f46  Among some skeletal remains lies 80\rGold Coins
+ 161  003f75  In a beautifully sealed compartment\rthere is a sleep spell.
+ 162  003fb1  In a clumsly hidden secret compartment\r30 shining Gold Coins are visible.
+ 163  003ffb  On the floor you find 60 Gold Coins
+ 164  00401f  Lying of the floor you find 100 Gold\rCoins
+ 165  00404a  Lying of the floor is the very ornate\rRing of Wonders.
+ 166  004081  On the floor you find 25 Gold Coins.
+ 167  0040a6  Among some damp skeletal remains is a\rfoul smelling Potion of Health.
+ 168  0040ec  Lying beneath the skeletal remains of\ran Elven body is 10 Gold Coins.
+ 169  004132  On the floor is 200 Gold Coins
+ 170  004151  On the floor is 300 Gold Coins
+ 171  004170  In a wooden casket lies 100 Gold Coins
+ 172  004197  In a well made chest is a time worn\rSpell of Lightning Bolt.
+ 173  0041d4  In a casket is a rather plain looking\rPotion of Health.
+ 174  00420c  On the floor is a slightly\rtarnished Broadsword.
+ 175  00423d  In the bottom of a perfectly preserved\rceramic urn is a pair of Elven Gloves\rof Strength.
+ 176  004297  In a ceramic urn lies a small pouch\rcontaining 50 Gold Coins.
+ 177  0042d5  Hidden in the altar is an\rancient Spirit Blade.
+ 178  004305  Concealed in a clumsy looking\rsecret compartment is a Healing\rPotion.
+ 179  00434b  At the bottom of an urn is 75 Gold\rCoins.
+ 180  004375  At the bottom of an urn is 200 Gold\rCoins.
+ 181  0043a0  Placed in the base of an ornamental\rUrn is the Talisman of Lore.
+ 182  0043e1  At the bottom of an ordinary looking\rUrn is The Oracle Stone
+ 183  00441e  Inside the Sarcophagus you find\ra foul smelling Potion of Health.
+ 184  004460  Inside the Sarcophagus you find\ra shiny gem worth 100 Gold Coins
+ 185  0044a1  Hidden in the dusty ashes of a\rfire pit is 100 Gold Coins
+ 186  0044db  At the bottom of a fire pit\ris a Ball of Flame Potion.
+ 187  004512  Lying on the floor beside the\rdoor is a 80 Gold Coins.
+ 188  004549  In the corner of the room next\rto a pillar is 500 Gold Coins.
+ 189  004587  Hidden in a secret compartment\ris a wooden box containing a\rRing of Sure Sight.
+ 190  0045d7  Lying in a crack on the floor\ris 60 tarnished Gold Coins
+ 191  004610  Behind a loose stone in the wall\ris 200 Gold Coins.
+ 192  004644  Underneath a Grate lies 120 Gold\rCoins.
+ 193  00466c  Lying a the bottom of a water pool\ris a perfectly preserved Potion of\rSwift Wind.
+ 194  0046be  Beside a pile of stones is a gem\rworth 80 Gold Coins .
+ 195  0046f5  In front of the statue is\ra Small potion of Health.
+ 196  004729  Amongst some ancient skeletal remains\rlies 60 Gold Coins
+ 197  004762  At the bottom of a grate is a\rPotion of Courage.
+ 198  004793  Amongst the moss surrounding the \rcracked pave is 20 Gold Coins.
+ 199  0047d4  In a conventional chest is the\rAmulet of Tambor Rin.
+ 200  004809  Hidden in a gold sarchophagus is\r50 Gold coins.
+ 201  004839  In a secret compartment is a small\rpouch containing 50 Gold coins.
+ 202  00487c  Along with a pile of useless bones in\ra secret compartment you find a Ring\rof Movement.
+ 203  0048d4  You find a used potion bottle containing\r80 Gold coins.
+ 204  00490c  Under a pile of skeletal remains you\rfind a small Potion of Health.
+ 205  004950  Within a small patch of poisonous.\rfungi lies 60 Gold coins.
+ 206  00498d  In a bone ridden sarcophagus you\rfind an Elixer of Life potion.
+ 207  0049cd  At the bottom of a large grate is\r55 Gold Coins.
+ 208  0049fe  Underneath an altar you find a\rsmall Gem worth 25 Gold coins.
+ 209  004a3c  Beside a chair you find 200 Gold\rCoins.
+ 210  004a64  Inside the skull of a long felled\rHumans remains lies 10 Gold Coins.
+ 211  004aa9  Carefully hidden at the bottom\rof a dark well in an air tight\rcoffer are 50 Gold coins worth\rof finely crafted gems.
+ 212  004b1e  In a dirty battered chest lies a dust\rcovered canteen of healing.
+ 213  004b60  On bloodstained marble altar you\rdiscover an elaberatly carved topaz\rworth 150 gold coins.
+ 214  004bbb  In a well hidden secret compartment\ryou find a flask of ogre strength.
+ 215  004c02  Behind two stone pillars lies an\rancient Fireball Spell.
+ 216  004c3b  Placed on a finely crafted altar you\rfind two blood stained gold goblets\rworth 200 gold coins.
+ 217  004c9a  In a finely crafted chest under an old\roak table you discover Paravane, the\rShield of Sorasil.
+ 218  004cf9  A search of a crafted marble\rsarcophagus reveals the remains of\rVoaran Spleinripper, the mighty king\rof the barbaric White Tooth Clan,\rlaid across his body is the dreaded\rbroadsword Venom.
+ 219  004db6  In a chaotic looking sarcophagus\rlies the skeletal remains of Ratspew\rBlackfang the infamous ratman general\rupon his body is a jewelled pendant\rworth 180 gold coins.
+ 220  004e5c  You open an ancient dusty\rsarcophagus to reveal the carcass\rof Sekula Bonebreaker the evil\rratman priest,on his withered\rand rotting skeletal fingers you\rfind an intricately carved ring\rwith a beutiful diamond set within\rit worth 250 gold coins.
+ 221  004f52  Embedded in the cadaver of a\rfrail looking halfling you\rremove a rusty dagger.
+ 222  004fa1  Scattered about on a battered wine\rstained table is a gold nugget worth\r10 gold coins.
+ 223  004ff8  Placed at the side of a scum ridden\rwell is a mouldy Potion of Healing.
+ 224  005040  Hunting through a selection of disgusting\rtasting wines, ales and mead you luckily\rfind a bottle of Health.
+ 225  0050ac  Buried under some repulsive looking\rsmelly fungus you dig out a rotting\rcloth purse containing 10 filthy\rgold coins.
+ 226  005121  On an old knife scared table scattered\rwith dice, playing cards and chess\rpieces you gather up 20 gold coins.
+ 227  00518f  In a battered rosewood chest filled\rwith mould and and rotting meat you\rdiscover a leather pouch with an\runblemished pearl inside worth 50 gold\rcoins.
+ 228  005226  After breaking the lock on a mahogony\rchest you find a pair of smelly Boots\rof speed.
+ 229  00527c  Half buried in a muddy pond is a dirty\rflask of healing.
+ 230  0052b5  After Examining a carved stone altar\rcrudely splashed in blood you find\ra golden chalice containing a\rdisgusting smelling potion of rock skin.
+ 231  005344  You notice in a hollow in the wall\rbehind a lit furnace As you reach into\rit, the intense heat from the furnace\rblisters your skin, and pull a strange\rbottle with an Elixer of Life inside.
+ 232  005401  You are just about to give up your\rsearch in vain when you notice a\rbundle under a large teak table.\rExamining the bundle you discover\rit is a full set of gleaming plate\rarmour.
+ 233  0054b3  Scattered about on a battered oak\rtable are 20 gold coins.
+ 234  0054ee  Examining the furness you only find\rashes but a newly forged toolkit lays\rbeside a well used anvil.
+ 235  005552  Seaching through a pit full of rocks,\rbone and various shards of metal you\rfind a gold nugget worth 50 gold coins.
+ 236  0055c5  Layed out upon an anvil is a shiny\rset of plate armour that a smith was\rjust adding finishing touches to.
+ 237  00562f  On the end of an anvil still hot from\rthe forge is a golden ring of movement.
+ 238  00567d  Using a pair of tongs that are hung\ron the side of furnace you pick out\ra gleaming object which to your\rsurprise is a beautiful Ring of\rSuresight.
+ 239  005710  In an already open rosewood chest you\rcount out 150 gold coins.
+ 240  005750  Unravelled upon a table,with ancient\rrunes carved into it, is a scroll\rof Demoralise.
+ 241  0057a6  Searching through ash, boulders and\rlumps of metal you find 50 gold coins\rthat have spilled out of a rotten pouch.
+ 242  005819  Searching through various piles of\rbroken weapons that are waiting to\rbe reforged, you see an odd looking\rdagger. Picking up the dagger you see\rit has elven runes inscibed upon it,\rwhich translated mean the Dagger of Might.
+ 243  0058f9  Placed on a large teak table is one\rof the great cloaks of warding,\rlegend say they can render you\rinvisible to giants.
+ 244  005971  After smashing the weak lock on a\rcasket that lays under a table, you\rsee a bundle inside wrapped in wax\rpaper. Unrapping the paper you find\ra mighty Cloak of Warding.
+ 245  005a19  Carefully folded up and placed on\ra well used wine stained table you\rfind one of the four cloaks of warding.\rSuperstition says they render you\rinvisible to certain giants.
+ 246  005ac5  As you search the area you notice\ra trunk hidden under a grate. Prising\rthe top of the grate you pull the\rtrunk. Inside it is a Cloak of Warding,\rwhich rumour has it grant you\rinvisibility when worn.
+ 247  005b8d  Concealed in the depths of the ashes\rin a disused furnace is a canister.\rInside the canister is a scroll with\ra wall of water spell inscribed on it.
+ 248  005c22  You search through an assortment of\rwines, ales and meads that are\rscattered about on a dirty table and\rfind a pungent smelling potion of\rhealing.
+ 249  005cb5  You find a solid platinum nugget\rbehind an iron anvil worth 50 gold\rcoins.
+ 250  005d00  Opening up a small satchel placed on\ra chair you find a scroll which you\rdecipher as being a spell of Healing\rWind.
+ 251  005d74  After a thorough search of the golem>s\rprison you discover an elf>s carcass at\rthe bottom of a pit trap. Searching the\rgrisly elven remains you find 30 gold\rcoins.
+ 252  005e18  Hunting around the dismal storeroom\ryou find a rusty weapons rack. You\rclumsily pull the axe off the rack\rshowering yourself in dust.
+ 253  005e9e  Searching the gloomy bone strewn\rDrago-lich guardroom you find 20\rgold coins piled up on a knife\rscarred table.
+ 254  005f0e  Behind a stone carved statue of a\rnoble looking Drago-lich you see\ra worn old scroll. You pick up\rthe scroll and read the arcane\rwriting upon it translating it\ryou realise it is a Wall of\rFire spell.
+ 255  005fd6  Cautiously prising open the\rimmaculatly carved sarcophagus\ryou see the mummified remains of\ra Drago lich placed upon his head\ris a platinum jewelled crown worth\r150 gold coins.
+ 256  006087  Searching into the depths of two\rcracked vases you pull out a bundle\rof old smelly rags. Amongst these\ris a vial of courage.
+ 257  006104  Searching the remains of a sword hewn\rlizardman carcass you find a leather\rpouch containing a small uncut topaz\rworth 50 gold coins.
+ 258  006189  The lid of the sarcophagus opens with\ran eerie creak. As you carefully\rsearch it you find a nasty smelling\rdead Dragolich. On his body is a fairly\rnew set of chain mail which you take.
+ 259  006242  Inspecting a flawless solid gold\rsarcophagus in the room you discover\rit is empty, as if waiting the arrival\rof someone of great importance. You\rcannot help but ask yourself whom?
+ 260  0062f6  Smashing the lock on an oak chest you\rpeer inside and find an asortment of\rspakling gems worth 150 gold coins.
+ 261  006365  On a marble altar you see two\rbeautiful gold goblets with rubies\rset into them. Picking them up you\rfind they are quite heavy and are\rworth 50 gold coins each.
+ 262  006405  Forcing open an ancient sarcophagus\rwith the edge of your sword you see\ra well decomposed Drago Lich. On\rhis extremely large cadaver placed\ron his head is a silver Helm of defence.
+ 263  0064ba  Rumaging through the assorted cups,\rletters and books on a rickety teak\rtable you find a potion of healing.
+ 264  006526  Painstakingly searching the room\rfor several minutes you discover\rnothing, and are just about to give\rup when you accidently trigger off\ra pressure pad revealling a secret\rcompartment in the north wall.\rCarefully placed in the compartment\ris a beautiful platinum statuette\rworth 200 gold coins.
+ 265  00664d  Reaching round the back of a cracked\rvase you find a small leather purse\rwith 20 gold coins inside.
+ 266  0066b1  Cautiously opening a chest made of\rpine you hear it make a strange\rclicking noise. You pause anticipating\ra trap and two darts fly out of a\rsmall hole and strike the wall behind\ryou. Breathing a sigh of relief you\rtake the amulet of protection that\rlies within the chest.
+ 267  0067c1  Carefully picking the lock on an oak\rchest you see a black cloth inside.\rWrapped in the cloth are the gauntlets\rof virtue. As you pick them up you\rfeel the power of centuries of magic\rflowing through you
+ 268  00688d  Placed on the center of an unaturally\rcold altar you behold the helm of\rSorasil <Albios>. Taking the helm you\rfeel a surge of wisdom flow through\ryour mind.
+ 269  00692a  On the top of a shimmering gold\rsarcophagus is a large opaque emerald\rworth 200 gold coins which take. But\rtry as you might you cannot prise the\rsarcophagus open.
+ 270  0069cd  After searching all the stone carved\rfaces you find one that still has an\reye in it. Plucking out the eye you\rsee its a grime covered diamond worth\r80 gold coins.
+ 271  006a70  Searching a desecrated grave you\rfind a bundle of rags, in the folds \rof the rags you discover an old\rparchment inscribed with the words \r<Beware the teleports, many a soul\rhas perished searching for the hidden\rsolution. A teleport by chair will\rgive thee two forward.> The rest is\runreadable.
+ 272  006b96  You open up an old dusty sarcophagus\rwhich is bare except for a few dry\rbones. You are just about to give up\ryour search when you clumsily knock a\rpanel off the front. Behind the panel\ris a spell of Healing Wind on an old\rscroll.
+ 273  006c7c  You pick the lock on the Kcintu>s\rchest. Inside is a small velvet lined\rbox which contains an unblemished\rcrystal of swift wind.
+ 274  006cfd  Kicking open a fragile oak chest you\rsee two bottles inside. Examining the\rcontents of both bottles you notice\rthat one is empty but that the other\rone contains a Potion of Healing.
+ 275  006db3  Hidden in the mouth of a carved stone\rface is a small flask containing a\rpotion of Heroic Brew.
+ 276  006e13  You open up an archaic looking\rsarcophagus with magical runes\rengraved on it. Inside is an old grey\rcloak and the Staff of Doom which\ryou take.
+ 277  006ea3  You open up a strange looking chest\rwhich has elven runes carved upon it.\rInside is <Bane> the notorious Dark\rElfs> short sword.
+ 278  006f24  Inside an unlocked teak chest is a\rsmall cloth pouch. Ripping open the\rpouch you see it contains a ring of\rSwift Wind.
+ 279  006f9b  After being teleported round the\rroom for several moments you\reventually are placed in front of\ra mighty altar. Laid upon the\raltar is the unique Sceptre of\rSorasil <Palaestra>.
+ 280  00704d  Peering into the depths of a stone\rwell you see the bucket at the\rbottom. Pulling it up you find a\rwell preserved Potion of Healing\rin the cool water of the well.
+ 281  0070f0  Placed on an arcane sculptured altar\rare two golden chalices worth 50 gold\rcoins each.
+ 282  007147  You inspect an odd looking chest\rthats making a weird purring noise,\rwhen you touch the chest it feels as\rif its alive. Upon opening it up you\rfind an Elixer of Life. As you take\rthe Elixer the chest makes an ear\rpiercing scream and is then silent.
+ 283  007240  You search through a cracked\rearthenware vase that stands in the\rcorner of the room and find a large\ropaque ruby worth 150 gold coins.
+ 284  0072c7  Opening up a solid stone sarcophagus\ryou see the gruesome remains of a\rdemonic assassin. On his rotting skull\ris a Helm of Defence which you\rreluctantly take.
+ 285  007366  You notice a skin bound book that lays\ron an altar. Carefully flicking through\rthe strange book you see that it is full\rof legends about the Kcintu empire but\rbefore you can progress past the first\rfew pages the book crumples to dust.
+ 286  007451  In an Icy Cold Sarcophagus are the\rwell preserved remains of a demonic\rassassin. On his wrist is a gold\rbraclet worth 100 gold coins.
+ 287  0074d7  You are just about to give up your\rsearch when you accidently knock\rover a chair. Wedged under the chair\ris an uncut transparent emerald worth\r150 gold coins.
+ 288  007576  Concealed in a Secret Compartment\rbehind an ornately framed painting\ris a Potion of Mind Control.
+ 289  0075d8  On a sturdy table hewn from solid\roak are several golden goblets.\rExamining the contents of the goblets\ryou find a Potion of Healing.
+ 290  00765e  Searching the surrounding area you\rnotice a crooked picture on the wall.\rAs you adjust it a gold ring falls\rout from behind the picture. Upon\rcloser examination you recognise it\ras a Ring of Perception.
+ 291  007729  Under a loose section of a flagstone\ris a small cloth pouch. Inside the\rpouch is a ring of detect traps and\rsecret doors.
+ 292  0077a3  Examining a steel grate you see it\rhas a loose cover pulling off the\rcover you notice a casket in a pile\rof debris. Opening the casket you find\ra beautiful sapphire with a strange\rblue liquid in it. The gem is\rinstantly recognisable one of the\rfabled Water Crystal.
+ 293  0078ad  Impaled on the stake trap is a\rluckless adventurer. You are just\rabout to carry on when you notice a\rfunny glint from his hand. On further\rinspection you see a Ring of Courage\ron his blood stained finger, which\ryou promptly take.
+ 294  007993  On an old pine table pock marked\rwith age you find a pile of 100\rshiny gold coins.
+ 295  0079e6  You search a cracked blue china urn\rand find an obsidian sphere. As you\rare peering at the sphere it slips\rfrom your hand and smashes on the\rfloor. Black liquid oozes out over\rthe floor and in its midst is a Ring\rof Rockskin,
+ 296  007ac8  Walking round the edge of the pool\ryou accidently slip and fall in,\rdrenching yourself, at the bottom\rof the pool is a small chest which\ryou drag out. Inside it is a well\rpreserved Elixer of Life.
+ 297  007b8d  Hidden underneath a charred ratman\rskull you find a large carved topaz\rworth 200 gold coins.
+ 298  007bea  Looking through various letters,\rconcerning an elven invasion, you\rfind an old battered scroll. Written\rupon the scroll are the neccessary\rincantations for a Flame of Healing\rspell
+ 299  007c9f  Deeply embedded into a pine desk is\ra strange looking dagger. As you draw\rit out of the table you notice it has\relven runes engraved upon its shaft\rwhich translates as <Biter>.
+ 300  007d50  Searching the room you discover a\rjug on a rickerty table. Picking it\rup for closer inspection you notice\rthe familar smell of a Potion of\rSwift Wind
+ 301  007de6  You stumble on a loose paving stone\ron the floor which conceals a small\rstone carved compartent. Inside the\rcompartment wrapped in cloth is an\rElixer of Life
+ 302  007e84  You find a large trunk under a table\rwith the words Armour Of Darkness\rengraved on it. Inside is a set of\rarmour made from a strange black metal.
+ 303  007f16  Taking a picture off the wall you\rfind a scroll nailed to the back.\rUpon the scroll are the chants to\rperform a Bridge of Stone spell.
+ 304  0080d3  As you make your way home, you notice\rthe land beginning to breath again\rThe flowers grow before your very eyes...
+ 305  008146  ...and the animals resurface.
+ 306  008164  Venthraxs> spell has been vanquished,\rand the people of Rhia are safe once more.
+ 307  0081ff  The people of Rhia are eternally grateful\rto you, and upon your return you are\rgranted the highest honour in the land...
+ 308  008278  ...statues of each and every one of\ryou are erected in the town square.
+ 309  0082c0  Once the festivities die down, you set\roff across the town to find Alamon to\rinform him of your success.
+ 310  007f9d  Venthrax has been defeated, and the dark\rElf hoards have disbanded.
+ 311  007fe1  The rule of tyranny is at an end.
+ 312  008003  As you watch Venthraxs> soul be torn\rfrom his very body,
+ 313  00803c  you can't help but feel immensely relieved.
+ 314  008068  You all admit there were times when the\rmight of the mage seemed overwhelming,
+ 315  0080b7  but you>ve finally done it.
+ 316  008329  As you present the mage with the sacred\rartifacts, the most incredible change\rovercomes him.
+ 317  008386  Alamon, the wizened old wizard that you\rknow has transformed into a knight in\rshining armour. You notice the crest on\rhis breastplate. The crest of Sorasil.
+ 318  008423  Noticing your looks of bewilderment He\rspeaks  <I am sorry, my friends. do not\rfeel that I have deceived you, for I am\rthe Knight Sorasil.>
+ 319  0084af  <It was vital for me to stay here and\rensure that Venthraxs> stranglehold on\rthe land extended no further.>
+ 320  00851b  <Thank you again, my friends, and let us\rall pray that your services shall not be\rrequired in the future.>
+ 321  008586  <Venthrax has been banished to the planes\rof Hell, and shall not return. You have\rserved Rhia well, and your names shall be\rin the history books for aeons to come.>
+ 322  00862b  
+ 323  00862b  
+ 324  008630         All out of Stock
+ 325  008648        You can carry no more
+ 326  008664  
+ 327  008664  
+ 328  008669      You have nothing to sell
+ 329  008686  Select an option.
+ 330  008698  Insert your save game disk.
+ 331  0086b4  Error!
+ 332  0086bb  Save was successful.
+ 333  0086d0  Load was successful.
+ 334  0086e5  Click again to confirm.
+ 335  0086fd  Game reset successful.
+ 336  008714  Select SAVE position.
+ 337  00872a  Select LOAD position.
+ 338  008740  Operation cancelled.
+ 339  008755  No save games found.
+ 340  00876a  Click to Continue.
+ 341  00877e  Press Left Mouse Button
+ 342  008796  Enter Code At Box   
+ 343  0087a8    
+ 344  0087ab  0
+ 345  0087ad  0
+ 346  0087b0  LOAD
+ 347  0087b5  SAVE
+ 348  0087ba  RESET
+ 349  0087c0  EXIT
+ 350  0087c5  Save Position 1
+ 351  0087d5  Save Position 2
+ 352  0087e5  Save Position 3
+ 353  0087f5  Save Position 4
+ 354  008805  Save Position 5
+ 355  008815  Save Position 6
+ 356  008825  Save Position 7
+ 357  008835  Save Position 8
+ 358  008845  After slaying the Golem you decide\rto pick through his grisly remains.\rUnclenching one of his mighty hands\ryou find a key entwined with human\rbones.
+ 359  0088da  Upon the Vampires> unearthly cold\rcorpse you notice the golden Ring\rof Elements on one of his claw\rlike fingers.
+ 360  00894b  Searching Thorastins> battered\rcadaver you find a strange tube\rconcealed by his armour. Opening\rup the tube you find an old map\rof the swamps.
+ 361  0089da  Examining Hornsons> vile remains\ryou see he is still cluthing a\rwooden pole in his right hand.\rPrising his broken fingers off\rthe pole you discover it is the\rmighty Staff Of Teleportation.

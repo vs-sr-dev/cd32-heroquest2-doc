@@ -1,0 +1,5 @@
+declared volume 25436 sectors, image 25663 sectors, overrun 227
+overrun is all zero
+unclaimed sectors inside the declared volume: 24304 in 2 runs
+   LBA 23..24294 (24272 sectors) all zero
+   LBA 25404..25435 (32 sectors) all zero

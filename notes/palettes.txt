@@ -1,0 +1,13 @@
+QuestII.hunk4                      off      0   66 entries  distinct  20  EHB 16/32
+QuestII.hunk4                      off    158   42 entries  distinct  23  
+QuestII.hunk4                      off    302   18 entries  distinct   5  
+QuestII.hunk4                      off    378   18 entries  distinct   5  
+QuestII.hunk4                      off    442   24 entries  distinct  20  
+QuestII.hunk4                      off    518   24 entries  distinct  19  
+QuestII.hunk4                      off   1856   67 entries  distinct  33  EHB 16/32
+QuestII.hunk4                      off   1994   64 entries  distinct  33  EHB 16/32
+QuestII.hunk4                      off   2126   64 entries  distinct  33  EHB 16/32
+QuestII.hunk4                      off   2278   45 entries  distinct  27  
+QuestII.hunk4                      off   2370   64 entries  distinct  33  EHB 16/32
+QuestII.hunk4                      off   2502   68 entries  distinct  35  EHB 16/32
+QuestII.hunk4                      off   2642  113 entries  distinct  44  EHB 16/32

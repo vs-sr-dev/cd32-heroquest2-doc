@@ -1,0 +1,117 @@
+AudioG.Bin                   RNC            358678 ->   479930   74.7%  CRC ok  key xor 0x5ED0
+CreditsG.Bin                 container[0] at     12 ->   124762  key xor 0x5ED0
+CreditsG.Bin                 container[1] at  89678 ->    57102  key plain
+CreditsG.Bin                 container[2] at 144198 ->   124000  key plain
+CreditsG.Bin                 container  3   154636 ->   305864   50.6%  offsets 12,89678,144198
+Deutsch.Bin                  RNC             16196 ->    38203   42.4%  CRC ok  key xor 0x5ED0
+English.Bin                  RNC             15409 ->    35479   43.4%  CRC ok  key xor 0x5ED0
+FastG.Bin                    RNC             19582 ->   152678   12.8%  CRC ok  key xor 0x5ED0
+Francais.Bin                 RNC             15133 ->    37465   40.4%  CRC ok  key xor 0x5ED0
+GameG.Bin                    RNC             48595 ->   192094   25.3%  CRC ok  key xor 0x5ED0
+Gremlin.Pak                  RNC             14770 ->    40000   36.9%  CRC ok  key xor 0x5ED0
+HQ2Game.Rnc                  RNC             52143 ->   106230   49.1%  CRC ok  key xor 0x5ED0
+HQ2Title.Rnc                 RNC            128511 ->   176716   72.7%  CRC ok  key plain
+HeroLogo.Pak                 RNC              5576 ->    40000   13.9%  CRC ok  key xor 0x5ED0
+Intro.Rnc                    RNC            145364 ->   180922   80.3%  CRC ok  key plain
+OverG.Rnc                    container[0] at     32 ->    40000  key plain
+OverG.Rnc                    container[1] at  11552 ->    40000  key plain
+OverG.Rnc                    container[2] at  22010 ->    40000  key plain
+OverG.Rnc                    container[3] at  31356 ->    40000  key plain
+OverG.Rnc                    container[4] EMPTY SLOT
+OverG.Rnc                    container[5] at  43168 ->    54194  key xor 0x5ED0
+OverG.Rnc                    container[6] at  43168 ->    54194  key xor 0x5ED0
+OverG.Rnc                    container[7] at  43168 ->    54194  key xor 0x5ED0
+OverG.Rnc                    container  8    89198 ->   322582   27.7%  offsets 32,11552,22010,31356,0,43168,43168,43168
+Pack.Bin                     container[0] at     20 ->    34794  key plain
+Pack.Bin                     container[1] at  21388 ->    55376  key plain
+Pack.Bin                     container[2] at  46126 ->    52374  key plain
+Pack.Bin                     container[3] at  69980 ->    37184  key plain
+Pack.Bin                     container[4] at 104264 ->    15586  key plain
+Pack.Bin                     container  5   118036 ->   195314   60.4%  offsets 20,21388,46126,69980,104264
+Presents.Pak                 RNC               385 ->    40000    1.0%  CRC ok  key xor 0x5ED0
+QuestII                      hunk 1         58928 ->   113112  reloc at 95044 (4517 entries follow), hdr 00005cd1, alloc 113116, key xor 0xBE1A (from stream)
+QuestII                      hunk 2         22708 ->    51660  reloc at 47560 (1025 entries follow), hdr 00002e72, alloc 51664, key xor 0xBE1A (from stream)
+QuestII                      hunk 4           976 ->     3536  reloc at 3536 (0 entries follow), hdr 40000374, alloc 3540, key xor 0xBE1A (from stream)
+ShopG.Rnc                    RNC             49881 ->    88162   56.6%  CRC ok  key plain
+TitleG.Rnc                   RNC             29568 ->    61566   48.0%  CRC ok  key plain
+Trader.Rnc                   RNC             35287 ->    82920   42.6%  CRC ok  key xor 0x5ED0
+loaderblackpal               raw               572
+Bits/Aldoth.Bit              RNC             18667 ->    32748   57.0%  CRC ok  key xor 0x5ED0
+Bits/Castle.Bit              RNC             18291 ->    32748   55.9%  CRC ok  key xor 0x5ED0
+Bits/Islands.Bit             RNC             17584 ->    31488   55.8%  CRC ok  key xor 0x5ED0
+Bits/Oblivion.Bit            RNC             18458 ->    32760   56.3%  CRC ok  key xor 0x5ED0
+Bits/Oracle.Bit              RNC             17595 ->    30996   56.8%  CRC ok  key xor 0x5ED0
+Bits/Sewers.Bit              RNC             16957 ->    32664   51.9%  CRC ok  key xor 0x5ED0
+Bits/Temple.Bit              RNC             17894 ->    32280   55.4%  CRC ok  key xor 0x5ED0
+Bits/Venthrax.Bit            RNC             19189 ->    32688   58.7%  CRC ok  key xor 0x5ED0
+Bits/Yaserat.Bit             RNC             18548 ->    32736   56.7%  CRC ok  key xor 0x5ED0
+C/Assign                     raw              3220
+C/Stack                      raw               872
+C/setpatch                   raw             12968
+Chaps/Assassin.Raw           RNC              2784 ->     8208   33.9%  CRC ok  key xor 0x5ED0
+Chaps/Barbrian.Raw           RNC              8785 ->    17112   51.3%  CRC ok  key xor 0x5ED0
+Chaps/Beholder.Raw           RNC              2546 ->     8448   30.1%  CRC ok  key xor 0x5ED0
+Chaps/BigMouth.Raw           RNC              3047 ->     5208   58.5%  CRC ok  key xor 0x5ED0
+Chaps/Cleric.Raw             RNC              7550 ->    17904   42.2%  CRC ok  key xor 0x5ED0
+Chaps/Coatl.Raw              RNC              4800 ->     7512   63.9%  CRC ok  key xor 0x5ED0
+Chaps/DarkElf.Raw            RNC              5036 ->     9048   55.7%  CRC ok  key xor 0x5ED0
+Chaps/DarkElfG.Raw           RNC              4992 ->     9048   55.2%  CRC ok  key xor 0x5ED0
+Chaps/DarkElfP.Raw           RNC              5799 ->     9048   64.1%  CRC ok  key xor 0x5ED0
+Chaps/DkDwarfP.Raw           RNC              4139 ->     7632   54.2%  CRC ok  key xor 0x5ED0
+Chaps/DkDwarfW.Raw           RNC              3724 ->     7488   49.7%  CRC ok  key xor 0x5ED0
+Chaps/DragKing.Raw           RNC              5716 ->     9192   62.2%  CRC ok  key xor 0x5ED0
+Chaps/DragLich.Raw           RNC              5687 ->     9216   61.7%  CRC ok  key xor 0x5ED0
+Chaps/Dwarf.Raw              RNC              7803 ->    15144   51.5%  CRC ok  key xor 0x5ED0
+Chaps/Elf.Raw                RNC              9018 ->    17208   52.4%  CRC ok  key xor 0x5ED0
+Chaps/Gargoyle.Raw           RNC              3463 ->     7488   46.2%  CRC ok  key xor 0x5ED0
+Chaps/Golem.Raw              RNC              3423 ->     8736   39.2%  CRC ok  key xor 0x5ED0
+Chaps/Hydra.Raw              RNC              4382 ->     8064   54.3%  CRC ok  key xor 0x5ED0
+Chaps/MindFlay.Raw           RNC              3439 ->     8160   42.1%  CRC ok  key xor 0x5ED0
+Chaps/MudMan.Raw             RNC              4205 ->     6672   63.0%  CRC ok  key xor 0x5ED0
+Chaps/Mummie.Raw             RNC              3721 ->     8448   44.0%  CRC ok  key xor 0x5ED0
+Chaps/Mystic.Raw             RNC              8843 ->    18216   48.5%  CRC ok  key xor 0x5ED0
+Chaps/Paladin.Raw            RNC              9196 ->    18744   49.1%  CRC ok  key xor 0x5ED0
+Chaps/Ranger.Raw             RNC              9181 ->    17616   52.1%  CRC ok  key xor 0x5ED0
+Chaps/RatManG.Raw            RNC              4075 ->     7752   52.6%  CRC ok  key xor 0x5ED0
+Chaps/RatManP.Raw            RNC              4536 ->     7968   56.9%  CRC ok  key xor 0x5ED0
+Chaps/RatManW.Raw            RNC              3921 ->     7752   50.6%  CRC ok  key xor 0x5ED0
+Chaps/Skeleton.Raw           RNC              3825 ->     8832   43.3%  CRC ok  key xor 0x5ED0
+Chaps/Snake.Raw              RNC              3629 ->     7056   51.4%  CRC ok  key xor 0x5ED0
+Chaps/Vampire.Raw            RNC              2995 ->     8544   35.1%  CRC ok  key xor 0x5ED0
+Chaps/Venthrax.Raw           RNC              1510 ->     2256   66.9%  CRC ok  key xor 0x5ED0
+Chaps/Wizard.Raw             RNC              9396 ->    17568   53.5%  CRC ok  key xor 0x5ED0
+Chaps/Wraith.Raw             RNC              2998 ->     7968   37.6%  CRC ok  key xor 0x5ED0
+Chaps/Zombie1.Raw            RNC              3769 ->     7440   50.7%  CRC ok  key xor 0x5ED0
+Chaps/Zombie2.Raw            RNC              3817 ->     7440   51.3%  CRC ok  key xor 0x5ED0
+Chaps/Zombie3.Raw            RNC              3854 ->     7440   51.8%  CRC ok  key xor 0x5ED0
+Charts/Aldoth.Map            RNC              3226 ->    32768    9.8%  CRC ok  key xor 0x5ED0
+Charts/Castle.Map            RNC              4046 ->    32768   12.3%  CRC ok  key xor 0x5ED0
+Charts/Islands.Map           RNC              3125 ->    32768    9.5%  CRC ok  key xor 0x5ED0
+Charts/Oblivion.Map          RNC              3417 ->    32768   10.4%  CRC ok  key xor 0x5ED0
+Charts/Oracle.Map            RNC              3385 ->    32768   10.3%  CRC ok  key xor 0x5ED0
+Charts/Sewers.Map            RNC              2851 ->    32768    8.7%  CRC ok  key xor 0x5ED0
+Charts/Temple.Map            RNC              4561 ->    32768   13.9%  CRC ok  key xor 0x5ED0
+Charts/Venthrax.Map          RNC              4639 ->    32768   14.2%  CRC ok  key xor 0x5ED0
+Charts/Yaserat.Map           RNC              2225 ->    32768    6.8%  CRC ok  key xor 0x5ED0
+Glued/Aldoth.Glu             RNC             21112 ->    40050   52.7%  CRC ok  key xor 0x5ED0
+Glued/Castle.Glu             RNC             20929 ->    40050   52.3%  CRC ok  key xor 0x5ED0
+Glued/Islands.Glu            RNC             19365 ->    40050   48.4%  CRC ok  key xor 0x5ED0
+Glued/Oblivion.Glu           RNC             21179 ->    40050   52.9%  CRC ok  key xor 0x5ED0
+Glued/Oracle.Glu             RNC             21429 ->    40050   53.5%  CRC ok  key xor 0x5ED0
+Glued/Sewers.Glu             RNC             19306 ->    40050   48.2%  CRC ok  key xor 0x5ED0
+Glued/Temple.Glu             RNC             21564 ->    40050   53.8%  CRC ok  key xor 0x5ED0
+Glued/Venthrax.Glu           RNC             22179 ->    40050   55.4%  CRC ok  key xor 0x5ED0
+Glued/Yaserat.Glu            RNC             20429 ->    40050   51.0%  CRC ok  key xor 0x5ED0
+S/startup-sequence           raw               208
+Sketch/Aldoth.Pak            RNC             18486 ->    32000   57.8%  CRC ok  key xor 0x5ED0
+Sketch/Castle.Pak            RNC             20556 ->    32000   64.2%  CRC ok  key xor 0x5ED0
+Sketch/Gremlin.Pak           RNC             14547 ->    40000   36.4%  CRC ok  key xor 0x5ED0
+Sketch/Islands.Pak           RNC             20949 ->    32000   65.5%  CRC ok  key xor 0x5ED0
+Sketch/Oblivion.Pak          RNC             19736 ->    32000   61.7%  CRC ok  key xor 0x5ED0
+Sketch/Oracle.Pak            RNC             19464 ->    32000   60.8%  CRC ok  key xor 0x5ED0
+Sketch/Sewers.Pak            RNC             21097 ->    32000   65.9%  CRC ok  key xor 0x5ED0
+Sketch/Temple.Pak            RNC             19725 ->    32000   61.6%  CRC ok  key xor 0x5ED0
+Sketch/Venthrax.Pak          RNC             20974 ->    32000   65.5%  CRC ok  key xor 0x5ED0
+Sketch/Yaserat.Pak           RNC             20755 ->    32000   64.9%  CRC ok  key xor 0x5ED0
+
+92 files carried 106 RNC blocks: 2138303 bytes on disc -> 4376479 bytes unpacked (48.9%)

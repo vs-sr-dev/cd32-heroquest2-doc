@@ -1,0 +1,39 @@
+== HeroQuest II - Legacy of Sorasil (1994)(Gremlin)[Track 01 of 06].iso: 1 files, 52557824 bytes
+   $00B8003C                    0
+   $C0DE0000 id constant        0
+   C2P port $00B80038           0
+   abs $DFF106 BPLCON3          0
+   abs $DFF10C BPLCON4          0
+   abs $DFF10E CLXCON2          0
+   abs $DFF1E4 DIWHIGH          0
+   abs $DFF1FC FMODE            0
+   abs $DFF1FE NOP              0
+   bare $00B80000 longword      1
+   bare 00 B8 00 xx             2
+   pointer load                 0
+== _work/files: 97 files, 2156143 bytes
+   $00B8003C                    0
+   $C0DE0000 id constant        0
+   C2P port $00B80038           0
+   abs $DFF106 BPLCON3          0
+   abs $DFF10C BPLCON4          0
+   abs $DFF10E CLXCON2          0
+   abs $DFF1E4 DIWHIGH          0
+   abs $DFF1FC FMODE            0
+   abs $DFF1FE NOP              0
+   bare $00B80000 longword      1
+   bare 00 B8 00 xx             2
+   pointer load                 0
+== _work/unpacked: 111 files, 4394319 bytes
+   $00B8003C                    0
+   $C0DE0000 id constant        0
+   C2P port $00B80038           0
+   abs $DFF106 BPLCON3          0
+   abs $DFF10C BPLCON4          0
+   abs $DFF10E CLXCON2          0
+   abs $DFF1E4 DIWHIGH          0
+   abs $DFF1FC FMODE            0
+   abs $DFF1FE NOP              0
+   bare $00B80000 longword      9
+   bare 00 B8 00 xx             81
+   pointer load                 0

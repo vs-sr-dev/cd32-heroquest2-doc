@@ -1,0 +1,256 @@
+=== QuestII.hunk1
+000700  NuNuNuH
+0009b6  graphics.library
+000a28  HBHCWBUCDCH
+000a6d  CS@SAH
+000b14  RlNuS9
+000b24  R\NuS9
+000b34  RLNuS9
+000b44  R<NuJ9
+000dde  Nu 0 1 2 3 4 5 6 7 8 91011121314151617181920
+00102c  :XQ@S@
+001214  KHRB$H|
+001537  ~J@kd`4
+001548  J@kT`$
+00155d  PJ@k>`
+0015b8  J@kd`4
+0015c7  jJ@kT`$
+00163b  zJ@kd`4
+00164c  J@kT`$
+001661  LJ@k>`
+0020fa  #/Nu y
+0024b9  @n"m$x
+0024c1  An"m$z
+0024fe  #Kf 09
+0026d4  '~mbg0
+002cac  JCn"Jy
+00309f   !"# !"#
+003d8c  o RFS@
+004097  Ng`SIJ
+004113  "p`r C
+0044d8  QAWAk 
+0045de  QAWAk 
+004b0e  JCn"Jy
+005406  :\QGSGJ(
+005952  RARBaTf
+005964  RBNuJ)
+005a7a  RARBaTf
+005a8c  RBNuJ)
+005b62  J@kFSA
+005be0  NuNuJCg
+005c1e  NqNuJ9
+005fde  LWLORWROFTFOH
+00601e  Nu0123456789ABCDEFA
+006222  g(JGg$A
+00631d  T]@RAQ
+0071b5  Ag R@XDC
+00745e  NqNqNqF
+0074fe  "Ka.TITHTJQ
+007598  a&THTJQ
+0078f8  SG'$#"Q
+007934  SG'$#"Q
+007bce  D@NuD@
+007cfc   F"H <
+007d34   F"H <
+007d62   F"H <
+007d89  ~ F"H <
+007dd6  Nu0123456789ABCDEFH
+007e7f  Rg$YAE
+007e95  r F"H <
+00817b  FpDr%t
+00857c  #=kzJ9
+0085f8  gpNu,y
+00863b  G${p*.;p2,<
+0087b1  B0; Fa
+0087e1  B0; $a
+009abe   JaHS@k 
+00a0c3  RImagitec ProTracker Replay Routine....(C)Copyright 1991 Imagitec Design Ltd....
+00a144  BQJAf2JBg(C
+00a198  0<7k"P
+00aa6e  NuJAg$
+00ab24  NuJAg$
+00abc7  %NuNuJAg
+00acec  f.JAg J(
+00ad29  "NuNuJAg@t
+00ad4c  HBJBf r
+00b6a8  SBTFJ@g
+00b7d6  SBTFJ@g
+00b8ca   @"@$@&@(@*@M
+00c196  :XQESE
+00c1ef  FSGJ[g,v
+00c652  :\SGQG$y
+00c810  :\SGQG$y
+00cba8  JDg.(Hx
+00d011  \$IS@k
+00d61a  lowlevel.library
+00d62b  dos.library
+00d637  graphics.library
+00d648  nonvolatile.library
+00d65c  cd.device
+00d666  gremlinp
+00d66f  Hero Quest II 
+00e12e  XONuJy
+00e468  k$gjJy
+00e548  d. {p4 P
+00eae2  \CXI820
+00f9ac  PH"{PP"Q
+00f9ba  ${PP$R
+010403  T"H~O<<
+01094c  Dng"Ry
+010faa  ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz1234567890()*+-:; 
+011358  :bg~>9
+0115c2  Nu,z3>p
+0119a6  ?ng80<
+012eb4  3bk.Jy
+013392  3jgtSy
+013452  3lf< Z"Z:9
+013472  ,p Z"Z:9
+01373e  (\a.0<
+014442  aDRNTGQ
+01448a  0;p62<
+014515  G {pV"X"Q
+0149dc  ?ng<0<
+014d38  `>JSg:
+015048  RV` XV
+01520e  Nup62<
+015474  FrogAndParrot
+015718  NuLegacy of Sorasil DISK
+015de4  SBTFJ@g
+015f24  SBTFJ@g
+015fd6  u0TITHTJQ
+016126  NuLegacy of Sorasil DISK 1:Pack.Bin
+01614a  Legacy of Sorasil DISK 1:Intro.Rnc
+01616d  Legacy of Sorasil DISK 1:Hq2title.Rnc
+016193  Legacy of Sorasil DISK 1:ShopG.Rnc
+0161b6  Legacy of Sorasil DISK 1:TitleG.Rnc
+0161da  Legacy of Sorasil DISK 1:Trader.Rnc
+0161fe  Legacy of Sorasil DISK 3:CreditsG.Bin
+016224  Legacy of Sorasil DISK 1:OverG.Rnc
+=== QuestII.hunk2
+0036e3  Ravenslock
+003763  Grimbeard
+0037e3  Stormbow
+003863  Celeste
+0038e3  Oakheart
+0039e3  Calorflame
+003cd9  f0w15efF
+003e21  fPv13Vgfh(
+003f22  #GBGGIE<]
+003fab  U0w22df
+003fd4  _^Ki.(('(
+004032  9<jha|
+0040f2  U0e1cPf
+00411e  V_]]ZZG
+0041d9  f@u234tf
+004204  W]XXWYG
+0043ef  V@U23Ced
+0044a4  {<@FFHF
+00457c  f0w23Cud
+0045a9  T_YYVY
+00466c  &?Dnf?#
+004729  V@`23Cdf
+0048b6  dqx||s}l
+00491e  9<``a`
+0049b6  KEHHKH
+00558a  &'()#$ !-.
+00a540  Legacy of Sorasil DISK 2:FASTG.BIN
+00a563  Legacy of Sorasil DISK 2:GAMEG.BIN
+00a586  Legacy of Sorasil DISK 3:HQ2GAME.RNC
+00a5ab  Legacy of Sorasil DISK 3:AUDIOG.BIN
+00a5cf  Legacy of Sorasil DISK 3:CHAPS/BARBRIAN.RAW
+00a5fb  Legacy of Sorasil DISK 3:CHAPS/CLERIC.RAW
+00a625  Legacy of Sorasil DISK 3:CHAPS/DWARF.RAW
+00a64e  Legacy of Sorasil DISK 3:CHAPS/ELF.RAW
+00a675  Legacy of Sorasil DISK 3:CHAPS/MYSTIC.RAW
+00a69f  Legacy of Sorasil DISK 3:CHAPS/PALADIN.RAW
+00a6ca  Legacy of Sorasil DISK 3:CHAPS/RANGER.RAW
+00a6f4  Legacy of Sorasil DISK 3:CHAPS/WIZARD.RAW
+00a71e  Legacy of Sorasil DISK 3:CHAPS/GOLEM.RAW
+00a747  Legacy of Sorasil DISK 3:CHAPS/VAMPIRE.RAW
+00a772  Legacy of Sorasil DISK 3:CHAPS/ZOMBIE1.RAW
+00a79d  Legacy of Sorasil DISK 3:CHAPS/ZOMBIE2.RAW
+00a7c8  Legacy of Sorasil DISK 3:CHAPS/ZOMBIE3.RAW
+00a7f3  Legacy of Sorasil DISK 3:CHAPS/MUMMIE.RAW
+00a81d  Legacy of Sorasil DISK 3:CHAPS/SKELETON.RAW
+00a849  Legacy of Sorasil DISK 3:CHAPS/WRAITH.RAW
+00a873  Legacy of Sorasil DISK 3:CHAPS/DARKELFG.RAW
+00a89f  Legacy of Sorasil DISK 3:CHAPS/DARKELFP.RAW
+00a8cb  Legacy of Sorasil DISK 3:CHAPS/DARKELF.RAW
+00a8f6  Legacy of Sorasil DISK 3:CHAPS/GARGOYLE.RAW
+00a922  Legacy of Sorasil DISK 3:CHAPS/DRAGKING.RAW
+00a94e  Legacy of Sorasil DISK 3:CHAPS/DRAGLICH.RAW
+00a97a  Legacy of Sorasil DISK 3:CHAPS/MINDFLAY.RAW
+00a9a6  Legacy of Sorasil DISK 3:CHAPS/MUDMAN.RAW
+00a9d0  Legacy of Sorasil DISK 3:CHAPS/RATMANW.RAW
+00a9fb  Legacy of Sorasil DISK 3:CHAPS/RATMANG.RAW
+00aa26  Legacy of Sorasil DISK 3:CHAPS/RATMANP.RAW
+00aa51  Legacy of Sorasil DISK 3:CHAPS/BEHOLDER.RAW
+00aa7d  Legacy of Sorasil DISK 3:CHAPS/DKDWARFP.RAW
+00aaa9  Legacy of Sorasil DISK 3:CHAPS/DKDWARFW.RAW
+00aad5  Legacy of Sorasil DISK 3:CHAPS/BIGMOUTH.RAW
+00ab01  Legacy of Sorasil DISK 3:CHAPS/HYDRA.RAW
+00ab2a  Legacy of Sorasil DISK 3:CHAPS/COATL.RAW
+00ab53  Legacy of Sorasil DISK 3:CHAPS/SNAKE.RAW
+00ab7c  Legacy of Sorasil DISK 3:CHAPS/ASSASSIN.RAW
+00aba8  Legacy of Sorasil DISK 3:CHAPS/VENTHRAX.RAW
+00abd4  Legacy of Sorasil DISK 1:English.Bin
+00abf9  Legacy of Sorasil DISK 1:Deutsch.Bin
+00ac1e  Legacy of Sorasil DISK 1:Francais.Bin
+00ac44  Legacy of Sorasil DISK 1:GREMLIN.PAK
+00ac69  Legacy of Sorasil DISK 1:HEROLOGO.PAK
+00ac8f  Legacy of Sorasil DISK 1:PRESENTS.PAK
+00acb5  Legacy of Sorasil DISK 2:SKETCH/YASERAT.PAK
+00ace1  Legacy of Sorasil DISK 2:SKETCH/ORACLE.PAK
+00ad0c  Legacy of Sorasil DISK 2:SKETCH/ISLANDS.PAK
+00ad38  Legacy of Sorasil DISK 2:SKETCH/CASTLE.PAK
+00ad63  Legacy of Sorasil DISK 2:SKETCH/SEWERS.PAK
+00ad8e  Legacy of Sorasil DISK 2:SKETCH/ALDOTH.PAK
+00adb9  Legacy of Sorasil DISK 2:SKETCH/OBLIVION.PAK
+00ade6  Legacy of Sorasil DISK 2:SKETCH/TEMPLE.PAK
+00ae11  Legacy of Sorasil DISK 2:SKETCH/VENTHRAX.PAK
+00ae3e  Legacy of Sorasil DISK 2:GLUED/YASERAT.GLU
+00ae69  Legacy of Sorasil DISK 2:GLUED/ORACLE.GLU
+00ae93  Legacy of Sorasil DISK 2:GLUED/ISLANDS.GLU
+00aebe  Legacy of Sorasil DISK 2:GLUED/CASTLE.GLU
+00aee8  Legacy of Sorasil DISK 2:GLUED/SEWERS.GLU
+00af12  Legacy of Sorasil DISK 2:GLUED/ALDOTH.GLU
+00af3c  Legacy of Sorasil DISK 2:GLUED/OBLIVION.GLU
+00af68  Legacy of Sorasil DISK 2:GLUED/TEMPLE.GLU
+00af92  Legacy of Sorasil DISK 2:GLUED/VENTHRAX.GLU
+00afbe  Legacy of Sorasil DISK 2:BITS/YASERAT.BIT
+00afe8  Legacy of Sorasil DISK 2:BITS/ORACLE.BIT
+00b011  Legacy of Sorasil DISK 2:BITS/ISLANDS.BIT
+00b03b  Legacy of Sorasil DISK 2:BITS/CASTLE.BIT
+00b064  Legacy of Sorasil DISK 2:BITS/SEWERS.BIT
+00b08d  Legacy of Sorasil DISK 2:BITS/ALDOTH.BIT
+00b0b6  Legacy of Sorasil DISK 2:BITS/OBLIVION.BIT
+00b0e1  Legacy of Sorasil DISK 2:BITS/TEMPLE.BIT
+00b10a  Legacy of Sorasil DISK 2:BITS/VENTHRAX.BIT
+00b135  Legacy of Sorasil DISK 2:CHARTS/YASERAT.MAP
+00b161  Legacy of Sorasil DISK 2:CHARTS/ORACLE.MAP
+00b18c  Legacy of Sorasil DISK 2:CHARTS/ISLANDS.MAP
+00b1b8  Legacy of Sorasil DISK 2:CHARTS/CASTLE.MAP
+00b1e3  Legacy of Sorasil DISK 2:CHARTS/SEWERS.MAP
+00b20e  Legacy of Sorasil DISK 2:CHARTS/ALDOTH.MAP
+00b239  Legacy of Sorasil DISK 2:CHARTS/OBLIVION.MAP
+00b266  Legacy of Sorasil DISK 2:CHARTS/TEMPLE.MAP
+00b291  Legacy of Sorasil DISK 2:CHARTS/VENTHRAX.MAP
+00b2be  Legacy of Sorasil DISK 2:Level.Map
+00b2e1  input.device
+=== loaderblackpal
+0000b0  Nulowlevel.library
+0000c3  dos.library
+0000cf  graphics.library
+0000e0  freeanim.library
+000158  FABASE
+000168  DOSBASE
+000178  DOSNAME
+000188  GFXNAME
+000198  BLUEBITS
+0001a8  GREENBITS
+0001bc  MYGFXBASE
+0001d0  BLACKCOLOURS
+0001e4  FREEANIMNAME
+0001f8  LOWLEVELBASE
+00020c  LOWLEVELNAME
+000220  OPENLIBRARIES

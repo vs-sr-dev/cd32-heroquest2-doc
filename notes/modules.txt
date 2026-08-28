@@ -1,0 +1,70 @@
+== CreditsG.Bin.0  (124762 bytes, SHA-1 17ca7d769cccb1cc6e39ba5026a2af918e500334)
+   title 'tree of life'  song length 13  patterns 19  sample bytes 104222
+   header implies 124762 bytes, file is 124762 (+0)
+      1 finehorn                 len  23408  vol  64  finetune 3  loop 11182+11778
+      2 copland_bang             len  36516  vol  64  finetune 0  loop 0+2
+      3 finehorn                 len  11704  vol  64  finetune 0  loop 0+2
+      4 midstring                len  29042  vol  64  finetune 0  loop 0+2
+     31 808 clap                 len   3552  vol  64  finetune 0  loop 0+2
+== HQ2Game.Rnc  (106230 bytes, SHA-1 079edf059bfd362fa48658db15d8a4c516ec6651)
+   title 'hquingame'  song length 46  patterns 33  sample bytes 71354
+   header implies 106230 bytes, file is 106230 (+0)
+      1 shanai                   len  15030  vol  64  finetune 0  loop 9768+5200
+      2 ocarine                  len  11438  vol  64  finetune 0  loop 6276+5162
+      3 taiko                    len   6194  vol  64  finetune 0  loop 0+2
+      4 bell                     len  12230  vol  64  finetune 0  loop 0+2
+      5 ahhhh.choir              len  21132  vol  64  finetune 13  loop 12628+8502
+      6 wind.          (loop)    len   5330  vol  64  finetune 0  loop 0+5330
+== HQ2Title.Rnc  (176716 bytes, SHA-1 afa83b4eb16dca5fc45c807da14a67cbfd375b57)
+   title 'notthesame'  song length 26  patterns 18  sample bytes 157200
+   header implies 176716 bytes, file is 176716 (+0)
+      1 heroquest ii             len  16586  vol  64  finetune 0  loop 158+16162
+      2 sc55horn                 len  23408  vol  64  finetune 0  loop 11628+11394
+      5 pitzicato                len   2676  vol  64  finetune 14  loop 0+2
+      6 snare2                   len   2784  vol  64  finetune 0  loop 0+2
+      7 fast hall string         len  10170  vol  64  finetune 15  loop 0+2
+      8 Strings7                 len  19800  vol  64  finetune 0  loop 8952+10848
+      9 timpani                  len  15446  vol  64  finetune 0  loop 0+2
+     10 copland_bang             len  36052  vol  64  finetune 0  loop 0+2
+     11 fith string              len  12242  vol  64  finetune 15  loop 0+2
+     12 incantation              len  18036  vol  64  finetune 14  loop 0+2
+== Intro.Rnc  (180922 bytes, SHA-1 cafcec6d9ede20d5e1d7bab26b8be8a7ab161f8c)
+   title 'intro'  song length 4  patterns 9  sample bytes 170622
+   header implies 180922 bytes, file is 180922 (+0)
+      1 wind.          (loop)    len   5330  vol  64  finetune 0  loop 0+5330
+      2 light                    len  31844  vol  64  finetune 0  loop 0+2
+      3 stranger                 len  28398  vol  64  finetune 0  loop 23974+4424
+      4 rumble                   len  30066  vol  64  finetune 0  loop 0+2
+      5 lowstring                len  21886  vol  64  finetune 0  loop 348+21538
+      6 highstring               len   3076  vol  64  finetune 1  loop 0+2
+      7 ravel_stab               len  13710  vol  64  finetune 0  loop 0+2
+      8 orchestralbash           len  18004  vol  64  finetune 0  loop 0+2
+      9 flame                    len  18308  vol  64  finetune 0  loop 0+18308
+== OverG.Rnc.5  (54194 bytes, SHA-1 21816d8ded31261b6a6cebca7c6213709f1dca01)
+   title 'artifact'  song length 2  patterns 3  sample bytes 50038
+   header implies 54194 bytes, file is 54194 (+0)
+      1 thunder                  len  16384  vol  64  finetune 0  loop 0+2
+      2                          len   6014  vol  64  finetune 0  loop 0+2
+      3 desertcello5             len  16638  vol  64  finetune 0  loop 3814+11392
+      4 minor choral loop        len  11002  vol  64  finetune 0  loop 0+2
+== OverG.Rnc.6  (54194 bytes, SHA-1 21816d8ded31261b6a6cebca7c6213709f1dca01)
+   title 'artifact'  song length 2  patterns 3  sample bytes 50038
+   header implies 54194 bytes, file is 54194 (+0)
+      1 thunder                  len  16384  vol  64  finetune 0  loop 0+2
+      2                          len   6014  vol  64  finetune 0  loop 0+2
+      3 desertcello5             len  16638  vol  64  finetune 0  loop 3814+11392
+      4 minor choral loop        len  11002  vol  64  finetune 0  loop 0+2
+== OverG.Rnc.7  (54194 bytes, SHA-1 21816d8ded31261b6a6cebca7c6213709f1dca01)
+   title 'artifact'  song length 2  patterns 3  sample bytes 50038
+   header implies 54194 bytes, file is 54194 (+0)
+      1 thunder                  len  16384  vol  64  finetune 0  loop 0+2
+      2                          len   6014  vol  64  finetune 0  loop 0+2
+      3 desertcello5             len  16638  vol  64  finetune 0  loop 3814+11392
+      4 minor choral loop        len  11002  vol  64  finetune 0  loop 0+2
+== Trader.Rnc  (82920 bytes, SHA-1 48efb2cdde2045bfd1b0d738d2233ac96e9da4f5)
+   title 'trader'  song length 10  patterns 8  sample bytes 73644
+   header implies 82920 bytes, file is 82920 (+0)
+      1 by the fire side         len  14970  vol  64  finetune 0  loop 0+2
+      2                          len  19672  vol  64  finetune 0  loop 0+2
+      3                          len  20462  vol  64  finetune 0  loop 0+2
+      4                          len  18540  vol  64  finetune 0  loop 0+2

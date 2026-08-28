@@ -1,0 +1,104 @@
+disk   path named by the loader           on disc?   in
+1      Pack.Bin                           yes        QuestII.hunk1+0x16128
+1      Intro.Rnc                          yes        QuestII.hunk1+0x1614a
+1      Hq2title.Rnc                       yes        QuestII.hunk1+0x1616d
+1      ShopG.Rnc                          yes        QuestII.hunk1+0x16193
+1      TitleG.Rnc                         yes        QuestII.hunk1+0x161b6
+1      Trader.Rnc                         yes        QuestII.hunk1+0x161da
+3      CreditsG.Bin                       yes        QuestII.hunk1+0x161fe
+1      OverG.Rnc                          yes        QuestII.hunk1+0x16224
+2      FASTG.BIN                          yes        QuestII.hunk2+0xa540
+2      GAMEG.BIN                          yes        QuestII.hunk2+0xa563
+3      HQ2GAME.RNC                        yes        QuestII.hunk2+0xa586
+3      AUDIOG.BIN                         yes        QuestII.hunk2+0xa5ab
+3      CHAPS/BARBRIAN.RAW                 yes        QuestII.hunk2+0xa5cf
+3      CHAPS/CLERIC.RAW                   yes        QuestII.hunk2+0xa5fb
+3      CHAPS/DWARF.RAW                    yes        QuestII.hunk2+0xa625
+3      CHAPS/ELF.RAW                      yes        QuestII.hunk2+0xa64e
+3      CHAPS/MYSTIC.RAW                   yes        QuestII.hunk2+0xa675
+3      CHAPS/PALADIN.RAW                  yes        QuestII.hunk2+0xa69f
+3      CHAPS/RANGER.RAW                   yes        QuestII.hunk2+0xa6ca
+3      CHAPS/WIZARD.RAW                   yes        QuestII.hunk2+0xa6f4
+3      CHAPS/GOLEM.RAW                    yes        QuestII.hunk2+0xa71e
+3      CHAPS/VAMPIRE.RAW                  yes        QuestII.hunk2+0xa747
+3      CHAPS/ZOMBIE1.RAW                  yes        QuestII.hunk2+0xa772
+3      CHAPS/ZOMBIE2.RAW                  yes        QuestII.hunk2+0xa79d
+3      CHAPS/ZOMBIE3.RAW                  yes        QuestII.hunk2+0xa7c8
+3      CHAPS/MUMMIE.RAW                   yes        QuestII.hunk2+0xa7f3
+3      CHAPS/SKELETON.RAW                 yes        QuestII.hunk2+0xa81d
+3      CHAPS/WRAITH.RAW                   yes        QuestII.hunk2+0xa849
+3      CHAPS/DARKELFG.RAW                 yes        QuestII.hunk2+0xa873
+3      CHAPS/DARKELFP.RAW                 yes        QuestII.hunk2+0xa89f
+3      CHAPS/DARKELF.RAW                  yes        QuestII.hunk2+0xa8cb
+3      CHAPS/GARGOYLE.RAW                 yes        QuestII.hunk2+0xa8f6
+3      CHAPS/DRAGKING.RAW                 yes        QuestII.hunk2+0xa922
+3      CHAPS/DRAGLICH.RAW                 yes        QuestII.hunk2+0xa94e
+3      CHAPS/MINDFLAY.RAW                 yes        QuestII.hunk2+0xa97a
+3      CHAPS/MUDMAN.RAW                   yes        QuestII.hunk2+0xa9a6
+3      CHAPS/RATMANW.RAW                  yes        QuestII.hunk2+0xa9d0
+3      CHAPS/RATMANG.RAW                  yes        QuestII.hunk2+0xa9fb
+3      CHAPS/RATMANP.RAW                  yes        QuestII.hunk2+0xaa26
+3      CHAPS/BEHOLDER.RAW                 yes        QuestII.hunk2+0xaa51
+3      CHAPS/DKDWARFP.RAW                 yes        QuestII.hunk2+0xaa7d
+3      CHAPS/DKDWARFW.RAW                 yes        QuestII.hunk2+0xaaa9
+3      CHAPS/BIGMOUTH.RAW                 yes        QuestII.hunk2+0xaad5
+3      CHAPS/HYDRA.RAW                    yes        QuestII.hunk2+0xab01
+3      CHAPS/COATL.RAW                    yes        QuestII.hunk2+0xab2a
+3      CHAPS/SNAKE.RAW                    yes        QuestII.hunk2+0xab53
+3      CHAPS/ASSASSIN.RAW                 yes        QuestII.hunk2+0xab7c
+3      CHAPS/VENTHRAX.RAW                 yes        QuestII.hunk2+0xaba8
+1      English.Bin                        yes        QuestII.hunk2+0xabd4
+1      Deutsch.Bin                        yes        QuestII.hunk2+0xabf9
+1      Francais.Bin                       yes        QuestII.hunk2+0xac1e
+1      GREMLIN.PAK                        yes        QuestII.hunk2+0xac44
+1      HEROLOGO.PAK                       yes        QuestII.hunk2+0xac69
+1      PRESENTS.PAK                       yes        QuestII.hunk2+0xac8f
+2      SKETCH/YASERAT.PAK                 yes        QuestII.hunk2+0xacb5
+2      SKETCH/ORACLE.PAK                  yes        QuestII.hunk2+0xace1
+2      SKETCH/ISLANDS.PAK                 yes        QuestII.hunk2+0xad0c
+2      SKETCH/CASTLE.PAK                  yes        QuestII.hunk2+0xad38
+2      SKETCH/SEWERS.PAK                  yes        QuestII.hunk2+0xad63
+2      SKETCH/ALDOTH.PAK                  yes        QuestII.hunk2+0xad8e
+2      SKETCH/OBLIVION.PAK                yes        QuestII.hunk2+0xadb9
+2      SKETCH/TEMPLE.PAK                  yes        QuestII.hunk2+0xade6
+2      SKETCH/VENTHRAX.PAK                yes        QuestII.hunk2+0xae11
+2      GLUED/YASERAT.GLU                  yes        QuestII.hunk2+0xae3e
+2      GLUED/ORACLE.GLU                   yes        QuestII.hunk2+0xae69
+2      GLUED/ISLANDS.GLU                  yes        QuestII.hunk2+0xae93
+2      GLUED/CASTLE.GLU                   yes        QuestII.hunk2+0xaebe
+2      GLUED/SEWERS.GLU                   yes        QuestII.hunk2+0xaee8
+2      GLUED/ALDOTH.GLU                   yes        QuestII.hunk2+0xaf12
+2      GLUED/OBLIVION.GLU                 yes        QuestII.hunk2+0xaf3c
+2      GLUED/TEMPLE.GLU                   yes        QuestII.hunk2+0xaf68
+2      GLUED/VENTHRAX.GLU                 yes        QuestII.hunk2+0xaf92
+2      BITS/YASERAT.BIT                   yes        QuestII.hunk2+0xafbe
+2      BITS/ORACLE.BIT                    yes        QuestII.hunk2+0xafe8
+2      BITS/ISLANDS.BIT                   yes        QuestII.hunk2+0xb011
+2      BITS/CASTLE.BIT                    yes        QuestII.hunk2+0xb03b
+2      BITS/SEWERS.BIT                    yes        QuestII.hunk2+0xb064
+2      BITS/ALDOTH.BIT                    yes        QuestII.hunk2+0xb08d
+2      BITS/OBLIVION.BIT                  yes        QuestII.hunk2+0xb0b6
+2      BITS/TEMPLE.BIT                    yes        QuestII.hunk2+0xb0e1
+2      BITS/VENTHRAX.BIT                  yes        QuestII.hunk2+0xb10a
+2      CHARTS/YASERAT.MAP                 yes        QuestII.hunk2+0xb135
+2      CHARTS/ORACLE.MAP                  yes        QuestII.hunk2+0xb161
+2      CHARTS/ISLANDS.MAP                 yes        QuestII.hunk2+0xb18c
+2      CHARTS/CASTLE.MAP                  yes        QuestII.hunk2+0xb1b8
+2      CHARTS/SEWERS.MAP                  yes        QuestII.hunk2+0xb1e3
+2      CHARTS/ALDOTH.MAP                  yes        QuestII.hunk2+0xb20e
+2      CHARTS/OBLIVION.MAP                yes        QuestII.hunk2+0xb239
+2      CHARTS/TEMPLE.MAP                  yes        QuestII.hunk2+0xb266
+2      CHARTS/VENTHRAX.MAP                yes        QuestII.hunk2+0xb291
+2      Level.Map                          MISSING    QuestII.hunk2+0xb2be
+
+floppy layout implied: disk 1: 13 files, disk 2: 39 files, disk 3: 39 files
+named and absent: 1  [(2, 'Level.Map')]
+
+on the disc and named by no path string: 7
+   C/Assign
+   C/setpatch
+   C/Stack
+   loaderblackpal
+   QuestII
+   S/startup-sequence
+   Sketch/Gremlin.Pak
