@@ -200,7 +200,7 @@ and all four are opened in one routine at `0xd27e`, back to back, **through
 |---|---|---:|---|
 | exec | `4.w`, 28 loads | **57** | `OpenLibrary` ×4, `OpenDevice` ×3, `DoIO` ×4, `SendIO`, `CheckIO` ×2, `WaitIO`, `AbortIO`, `CloseDevice`, `CloseLibrary` ×2, `AddPort` ×3, `RemPort`, `AllocSignal` ×2, `FindTask` ×2, `AllocMem` ×4, `SetIntVector` ×8, `AddIntServer`, `RemIntServer`, `Disable`/`Enable` ×5 each, `Forbid` ×2/`Permit` ×4 |
 | dos | `0xd5c4` | **9** | `Open` ×2, `Close` ×2, `Read`, `Write`, `Lock`, `UnLock`, `Examine` |
-| lowlevel | `0xd5c0` | **6** | `ReadJoyPort` ×3, `GetLanguageSelection`, `AddTimerInt`, `RemVBlankInt` |
+| lowlevel | `0xd5c0` | **6** | `ReadJoyPort` ×3, `GetLanguageSelection`, `SystemControlA`, `AddVBlankInt` |
 | nonvolatile | `0xd5cc` | **2** | `GetCopyNV`, `StoreNV` |
 | **graphics** | `0xd5c8` | **0** | — |
 
@@ -218,35 +218,34 @@ opened with `Open`/`Read`/`Close` rather than through `cd.device`. This title is
 neither of the two extremes the checklist describes: it uses AmigaDOS for its
 file system and the bare metal for everything else.
 
-**And there is an asymmetry in the interrupt handling worth recording.** The
-start-up routine at `0xd25c` ends with
+**The two remaining `lowlevel.library` calls set the machine up.** The start-up
+routine at `0xd25c` ends with
 
 ```
 0xd26c  lea     $d5ea,a1
 0xd272  movea.l $d5c0,a6          ; lowlevel.library
-0xd278  jsr     -72(a6)           ; AddTimerInt
+0xd278  jsr     -72(a6)           ; SystemControlA
 0xd27c  rts
 ```
 
-and the shutdown routine at `0xd2e0` is
+and the tag list at `0xd5ea` is `SCON_KillReq = TRUE`, `SCON_StopInput = TRUE`: no
+system requesters, no `input.device`. A routine at `0xd2e0` is
 
 ```
 0xd2e0  movea.l 4.w,a6
 0xd2e4  jsr     -120(a6)          ; Disable
 0xd2e8  movea.l a5,a0
 0xd2ea  movea.l $d5c0,a6
-0xd2f0  jsr     -108(a6)          ; RemVBlankInt
-0xd2f4  jsr     -126(a6)          ; Enable
+0xd2f0  jsr     -108(a6)          ; AddVBlankInt
+0xd2f4  movea.l 4.w,a6
+0xd2f8  jsr     -126(a6)          ; Enable
 ```
 
-`AddTimerInt` is −72 and its handle is returned in d0 and **discarded**;
-`RemVBlankInt` is −108 and takes its handle in a0. There is no `AddVBlankInt`
-(−102) and no `RemTimerInt` (−78) anywhere in the file. So the program installs
-a timer interrupt whose handle it throws away and removes a vertical-blank
-interrupt it never added, using whatever is in a5. Both lowlevel `Rem*`
-functions unlink an interrupt server from a list, so the mismatch may be
-invisible at run time; it is recorded here as measured and left in
-[doc 12](12-open-questions.md).
+which installs the vertical-blank routine whose address is in a5. Nothing in the
+code hunk was found to call it.
+
+*This page read the two as `AddTimerInt` and `RemVBlankInt` until December 2026, and
+found a defect in a pair that did not match. The names were wrong, not the game.*
 
 ## Inside hunk 2: the file table
 

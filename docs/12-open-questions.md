@@ -134,15 +134,11 @@ reading that it would exit immediately if it *were* called — because it compar
 22 bytes against a 17-character volume identifier — depends on what `Examine`
 returns for the boot volume's root, which was inferred and not observed.
 
-## 11. Why does the interrupt pair not match?
+## 11. Why does the interrupt pair not match? — withdrawn
 
-**Measured.** `AddTimerInt` (lowlevel −72) at start-up, handle discarded;
-`RemVBlankInt` (−108) at shutdown with a5. No `AddVBlankInt` (−102) and no
-`RemTimerInt` (−78) anywhere in the file.
-
-**Not measured.** Whether it matters. Both `Rem*` functions unlink an interrupt
-server from a list and the mismatch may be invisible at run time, but no
-emulator trace was run.
+It was never a pair. The two calls are `SystemControlA` (−72) and `AddVBlankInt`
+(−108), which had been named `AddTimerInt` and `RemVBlankInt` from a wrong table
+([05](05-executable.md)).
 
 ## 12. Eight save slots and one NVRAM item
 

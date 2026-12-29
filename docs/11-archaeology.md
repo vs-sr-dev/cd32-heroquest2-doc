@@ -230,14 +230,9 @@ or green anything in it. The likeliest reading is a fade that was written per
 colour channel and then deleted, leaving the labels; the disc does not settle
 it.
 
-## Two things that look like defects
+## Something that looks like a defect
 
-Recorded because they are measurable, not because the game visibly misbehaves.
-
-**The interrupt pair does not match.** Start-up calls `AddTimerInt` (lowlevel
-−72) and throws away the handle it returns; shutdown calls `RemVBlankInt`
-(−108) with whatever is in a5. There is no `AddVBlankInt` (−102) and no
-`RemTimerInt` (−78) in the file (doc 05).
+Recorded because it is measurable, not because the game visibly misbehaves.
 
 **The save writes 24 bytes and reads 238.** `StoreNV` is handed
 `(238 / 10) + 1` where `GetCopyNV`'s result is copied out 238 bytes at a time

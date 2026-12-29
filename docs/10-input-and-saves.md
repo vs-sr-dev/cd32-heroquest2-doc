@@ -60,8 +60,8 @@ btst #22                button 1  -> $36f60 (mouse path) / $36f62 (joystick path
 btst #23                button 2  -> $36f61 (mouse path) / $36f63 (joystick path)
 ```
 
-and nothing else. No `QueryKeys` (−48), no `GetKey` (−42), no `AddKBInt` (−54)
-and no `SetJoyPortAttrsA` (−114) anywhere in the file. Five of the CD32 pad's
+and nothing else. No `QueryKeys` (−54), no `GetKey` (−48), no `AddKBInt` (−60)
+and no `SetJoyPortAttrsA` (−132) anywhere in the file. Five of the CD32 pad's
 seven buttons are not read at all — which is what a game designed for a
 two-button Amiga mouse in 1993 looks like when it is moved to a console.
 

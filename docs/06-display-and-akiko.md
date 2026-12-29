@@ -57,7 +57,7 @@ Three independent tests, all zero.
 
 **1. The palette calls.** `graphics.library` is opened and, in 113,112 bytes of
 code, **never called at all** — no `movea.l $d5c8,a6` exists (doc 05). So
-`LoadRGB4` (−192) is zero and `LoadRGB32` (−858) is zero, and this is the
+`LoadRGB4` (−192) is zero and `LoadRGB32` (−882) is zero, and this is the
 checklist's third outcome — "this program programs the display itself" — in its
 strongest form: Microcosm at least called `LoadView` and `WaitTOF`, Gloom four
 functions; this program calls none.
